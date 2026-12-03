@@ -1,0 +1,4 @@
+{
+  "versao": "2.0.13",
+  "novidades": "Código de apoiador funcionando em apps com várias contas (como o IdleDeck): o campo agora fica na janelinha dentro do jogo e a extensão avisa quando não consegue conferir. Cada código vale em até 4 navegadores."
+}
